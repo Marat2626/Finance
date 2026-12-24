@@ -30,29 +30,8 @@
 
 ### **Tech Stack**
 ```kotlin
-// Ядро приложения
-- Kotlin 100% + Jetpack Compose
-- Clean Architecture + MVVM
-- Kotlin Coroutines & Flow
 
-// Хранение данных
-- Room Database (SQLite)
-- SharedPreferences для настроек
-- Apache POI для парсинга Excel
-
-// AI/ML компоненты
-- TensorFlow Lite (инференс на устройстве)
-- Python-модель для обучения (отдельный модуль)
-- Кастомная нейросеть для финансовых предсказаний
-
-// Навигация
-- Jetpack Navigation Compose
-- Single Activity Architecture
-
-
-## Стратегия ветвления
-
-В проекте используется GitHub Flow:
 - Основная ветка — `main` (защищена, прямые пуши запрещены).
 - Для каждой задачи создаётся отдельная ветка `feature/...`.
 - Изменения попадают в `main` только через Pull Request после проверки CI.
+<!-- CI check -->
